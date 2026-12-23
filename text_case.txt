@@ -1,0 +1,10 @@
+Student Grade Calculator - Test Cases
+
+1. Name: Priya, Marks: 85  -> Grade: B (Very Good! Keep it up! 👍)
+2. Name: John, Marks: 95   -> Grade: A
+3. Name: Sam, Marks: 72    -> Grade: C
+4. Name: Alex, Marks: 65   -> Grade: D
+5. Name: Bob, Marks: 40    -> Grade: F
+6. Invalid marks: 150      -> Prompts again (out of range)
+7. Invalid marks: -5       -> Prompts again (out of range)
+8. Invalid input: abc      -> Prompts again (not a number)
